@@ -31,4 +31,4 @@ The build must pass before you submit. It fails until every TODO in `app/` is do
 - `public/images/`: the menu images (do not change)
 - `app/fonts/`: the font file and its licence (do not change)
 
-Add `Live URL: <your URL>` at the top of this README once your app is deployed.
+Add `Live URL: https://ca-5-assignment.vercel.app/` at the top of this README once your app is deployed.
